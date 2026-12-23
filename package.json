@@ -1,0 +1,9 @@
+{
+  "name": "copilot-doc-sync-capstone",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/unit/*.test.js test/integration/*.test.js",
+    "sync": "node tools/doc-sync/cli.js"
+  }
+}

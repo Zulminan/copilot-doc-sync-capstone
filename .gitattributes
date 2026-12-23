@@ -1,0 +1,3 @@
+* text=auto eol=lf
+tools/doc-sync/** text eol=lf
+docs/PROJECT_DOCS.md text eol=lf
